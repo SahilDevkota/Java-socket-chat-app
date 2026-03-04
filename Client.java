@@ -36,7 +36,7 @@ public  class Client  implements ActionListener {
         f.add(p1);
 
         //Back button image
-        ImageIcon i1 = new ImageIcon(ClassLoader.getSystemResource("3.png"));
+        ImageIcon i1 = new ImageIcon(ClassLoader.getSystemResource("images/3.png"));
         Image i2 = i1.getImage().getScaledInstance(25,25,Image.SCALE_DEFAULT);
         ImageIcon i3 = new ImageIcon(i2);
         JLabel back = new JLabel(i3);
@@ -73,7 +73,7 @@ public  class Client  implements ActionListener {
         });
 
         //To add Profile picture
-        ImageIcon i4 = new ImageIcon(ClassLoader.getSystemResource("dp1.png"));
+        ImageIcon i4 = new ImageIcon(ClassLoader.getSystemResource("images/dp1.png"));
         Image i5 = i4.getImage().getScaledInstance(50,50,Image.SCALE_DEFAULT);
         ImageIcon i6 = new ImageIcon(i5);
         JLabel profile = new JLabel(i6);
@@ -81,7 +81,7 @@ public  class Client  implements ActionListener {
         p1.add(profile);
 
         //To add "video icon" picture
-        ImageIcon i7 = new ImageIcon(ClassLoader.getSystemResource("video.png"));
+        ImageIcon i7 = new ImageIcon(ClassLoader.getSystemResource("images/video.png"));
         Image i8 = i7.getImage().getScaledInstance(30,30,Image.SCALE_DEFAULT);
         ImageIcon i9 = new ImageIcon(i8);
         JLabel video = new JLabel(i9);
@@ -89,7 +89,7 @@ public  class Client  implements ActionListener {
         p1.add(video);
 
         //To add "phone icon" picture
-        ImageIcon i10 = new ImageIcon(ClassLoader.getSystemResource("phone.png"));
+        ImageIcon i10 = new ImageIcon(ClassLoader.getSystemResource("images/phone.png"));
         Image i11 = i10.getImage().getScaledInstance(35,30,Image.SCALE_DEFAULT);
         ImageIcon i12 = new ImageIcon(i11);
         JLabel phone = new JLabel(i12);
@@ -97,7 +97,7 @@ public  class Client  implements ActionListener {
         p1.add(phone);
 
         //To add "morevert icon" picture
-        ImageIcon i13 = new ImageIcon(ClassLoader.getSystemResource("3icon.png"));
+        ImageIcon i13 = new ImageIcon(ClassLoader.getSystemResource("images/3icon.png"));
         Image i14 = i13.getImage().getScaledInstance(10,25,Image.SCALE_DEFAULT);
         ImageIcon i15 = new ImageIcon(i14);
         JLabel morevert = new JLabel(i15);
